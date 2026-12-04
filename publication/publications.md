@@ -3,15 +3,15 @@ layout: home
 title: Publications
 ---
 
-<details open><summary><h2>2025</h2></summary>
+<details open><summary><h2>2026</h2></summary>
 <table>
 <tr>
     <td>
-    <a href="https://openreview.net/forum?id=vFP4e54pH5&noteId=vFP4e54pH5"><img src="graphics/RewardLearning.png" style="width:200px;height:60px;"> </a>
+    <a href="https://icml.cc/virtual/2026/poster/66112"><img src="graphics/RewardLearning.png" style="width:200px;height:60px;"> </a>
     </td>
     <td>
     <b style="color:rgb(230, 74, 255)">Reward Learning Through Ranking Mean Squared Error</b> <br> 
-    <b>(RLC Workshop on Reinforcement Learning Beyond Rewards)</b> <br>
+    <b>(ICML'26, RLC Workshop on Reinforcement Learning Beyond Rewards'25)</b> <br>
     <strong>Chaitanya Kharyal</strong>, Calarina Muslimani, Matthew E. Taylor
     </td>
 </tr>
